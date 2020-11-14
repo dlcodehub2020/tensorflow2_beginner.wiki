@@ -10,7 +10,7 @@
 What is image classification? 
 
 <div align="center">
-    <img src="https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/img_classification.jpg" width="600">
+    <img src="https://en.wikipedia.org/wiki/Iris_flower_data_set#/media/File:Iris_dataset_scatterplot.svg" width="600">
 </div>
 
 2. text classification
