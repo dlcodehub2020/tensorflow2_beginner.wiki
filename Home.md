@@ -8,7 +8,7 @@
 
 1. image classification
 What is image classification? 
-
+![](https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/img_classification.jpg)
 2. text classification
 3. structured data classification
 
