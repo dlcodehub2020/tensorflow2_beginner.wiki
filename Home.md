@@ -1,12 +1,13 @@
 # Welcome to the tensorflow2_beginner!
-Are you new to deep learning? Do you want to learn deep learning techniques with one of the most popular frameworks? If you are eager to quickly learning how to use tensorflow2 to train deep learning models to solve your real world problems. Don't miss our course of tensorflow2 for beginners. In this repository, you will find all course materials including comprehensive code implementations, and detailed explanations for each tutorials. 
+Are you new to deep learning? Do you want to learn deep learning techniques with one of the most popular frameworks? If you are eager to quickly learn how to use tensorflow2 to train deep learning models to solve your real world problems. Don't miss our course of tensorflow2 for beginners. 
 
 ## What do we offer in this course (12 episodes).
-This course includes 12 episodes of tutorials, which covers three main topic:
+This course includes 12 episodes of online tutorials. For each tutorial, you will find corresponding course materials including comprehensive code implementations with detailed explanations in this GitHub repository. The course covers three main topics:
 
-### How to create a deep learning environment
+### 1. How to create a deep learning environment:
+In the first episode of our course, you will learning how to setup a deep learning environment including virtual environment, and Jupyter notebook setups, and cuda and tensorflow installation.
 
-### How to build your own neural networks using TF2 to conduct:
+### 2. How to build your own neural networks using TF2 to conduct:
 
 1. structured data classification
 
@@ -32,7 +33,7 @@ What is image classification?
 </div>
 
 
-### How to save, load and evaluate your model
+### 3. How to save, load and evaluate your model
 
 ## What we focus on
 
