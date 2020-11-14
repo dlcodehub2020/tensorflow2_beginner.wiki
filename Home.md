@@ -38,7 +38,7 @@ This part is covered by the last three tutorials.
 
 ## What we focus on
 
-### Hands on practices using TF2, No formula! no theoretical knowledge!
+### Hands on practices using TF2, No formula! No theoretical knowledge!
 
 ### The shortest path to launch a training process
 
