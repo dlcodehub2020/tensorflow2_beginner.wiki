@@ -1,0 +1,21 @@
+# Welcome to the tensorflow2_beginner!
+
+## What can you learn from this course
+
+### How to create a deep learning environment
+
+### How to build your own neural networks using TF to conduct:
+
+1. image recognition
+2. text recognition
+3. structured data classification
+
+### How to save, load and evaluate your model
+
+## What we focus on
+
+### No formula, no theoretical knowledge
+
+### The shortest path to launch training
+
+### The 
