@@ -1,6 +1,6 @@
 # Welcome to the tensorflow2_beginner!
 
-## What can you learn from this course (11 episodes)
+## What can you learn from this course (12 episodes)
 
 ### How to create a deep learning environment
 
