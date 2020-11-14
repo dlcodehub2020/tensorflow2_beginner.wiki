@@ -38,8 +38,8 @@ This part is covered by the last three tutorials.
 
 ## What we focus on
 
-### No formula, no theoretical knowledge
+### Hands on practices using TF2, No formula! no theoretical knowledge!
 
-### The shortest path to launch training
+### The shortest path to launch a training process
 
-### The most commonly used APIs in practical projects
+### The most commonly used TF2 APIs in practical projects
