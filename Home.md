@@ -1,6 +1,8 @@
 # Welcome to the tensorflow2_beginner!
+This repository records course materials for tensorflow 2 beginners. If you are new to deep learning and tensorflow, this course is perfect for you to get familiar with some their basic concepts.  
 
 ## What can you learn from this course (12 episodes)
+This course includes 12 tutorials, which covers 
 
 ### How to create a deep learning environment
 
