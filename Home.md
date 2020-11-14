@@ -10,7 +10,7 @@ In the second tutorial, you will learning how to create a deep learning environm
 ### 2. How to build your own neural networks using TF2:
 This part will start with introducing basic methods to implement your own neural network structures. Then in the next 6 tutorials. You will learn how to use TF2 to process three types of input data, and build three classical neural networks to solve three classification tasks:
  
-1. structured data classification - this task is covered by two tutorials. They demonstrate how to solve the classical iris classification problem with structured data (tabular data in a CSV file). You will learning structured data processing, and how to implement and train a simple ANN model.
+1. Structured Data Classification - this task is covered by two tutorials. They demonstrate how to solve the classical iris classification problem with structured data (tabular data in a CSV file). You will learning structured data processing, and how to implement and train a simple ANN model.
 <div align="center">
     <img src="https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/iris_data.jpg" width="500">
 </div>
@@ -20,13 +20,13 @@ This part will start with introducing basic methods to implement your own neural
 </div>
 
 
-2. image classification 
-
+2. Image Classification - again, same as the previous task. We also designed two tutorials for this task. In the first tutorial, you will know how to process images using TF2. Then, in the second one, it shows how to train a CNN model to classify a image whether it 
+illustrates a cat or dog.
 <div align="center">
     <img src="https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/img_classification.jpg" width="600">
 </div>
 
-3. text classification
+3. text classification - in the next two tutorials, we focus on text processing. You will learn how to create a RNN model for sentiment analysis. 
 
 <div align="center">
     <img src="https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/text_classification.jpg" width="500">
@@ -34,7 +34,8 @@ This part will start with introducing basic methods to implement your own neural
 
 
 ### 3. How to save, load and evaluate your model
-In the last 
+This part is covered by the last three tutorials.  
+
 ## What we focus on
 
 ### No formula, no theoretical knowledge
