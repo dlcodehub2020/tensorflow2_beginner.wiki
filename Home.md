@@ -10,7 +10,7 @@
 What is image classification? 
 
 <div align="center">
-    <img src="https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/img_classification.jpg" width="600">
+    <img src="https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/img_classification.jpg">
 </div>
 
 2. text classification
