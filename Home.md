@@ -26,7 +26,7 @@ What is image classification?
 </div>
 
 <div align="center">
-    <img src="https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/iris_classification.jpg">
+    <img src="https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/iris_classification.jpg" width="700">
 </div>
 
 
