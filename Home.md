@@ -6,8 +6,8 @@
 
 ### How to build your own neural networks using TF2 to conduct:
 
-1. image recognition
-2. text recognition
+1. image classification
+2. text classification
 3. structured data classification
 
 ### How to save, load and evaluate your model
