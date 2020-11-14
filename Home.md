@@ -21,6 +21,12 @@ What is image classification?
 
 3. structured data classification
 
+<div align="center">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Iris_dataset_scatterplot.svg/220px-Iris_dataset_scatterplot.svg.png
+" width="500">
+</div>
+
+
 ### How to save, load and evaluate your model
 
 ## What we focus on
