@@ -4,7 +4,7 @@
 
 ### How to create a deep learning environment
 
-### How to build your own neural networks using TF to conduct:
+### How to build your own neural networks using TF2 to conduct:
 
 1. image recognition
 2. text recognition
