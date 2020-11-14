@@ -18,4 +18,4 @@
 
 ### The shortest path to launch training
 
-### The 
+### The most commonly used APIs in practical project
