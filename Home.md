@@ -40,6 +40,6 @@ This part is covered by the last three tutorials.
 
 ### Hands on practices using TF2, No formula! No theoretical knowledge!
 
-### The shortest path to launch a training process
+### The shortest path to launch a training process.
 
-### The most commonly used TF2 APIs in practical projects
+### The most commonly used TF2 APIs in practical projects.
