@@ -5,10 +5,11 @@ Are you new to deep learning? Do you want to learn deep learning techniques with
 This course includes 12 episodes of online tutorials. For each tutorial, you will find corresponding course materials including comprehensive code implementations with detailed explanations in this GitHub repository. The course covers three main topics:
 
 ### 1. How to create a deep learning environment:
-In the first episode of our course, you will learning how to setup a deep learning environment including virtual environment, and Jupyter notebook setups, and cuda and tensorflow installation.
+In the first tutorial, you will learning how to setup a deep learning environment including virtual environment, and Jupyter notebook setups, and cuda and tensorflow installation.
 
 ### 2. How to build your own neural networks using TF2 to conduct:
-
+This part is covered by several tutorials. You will learn to use three different of classical neural network models to solve three tasks for three types of data:
+ 
 1. structured data classification
 
 <div align="center">
@@ -19,8 +20,8 @@ In the first episode of our course, you will learning how to setup a deep learni
     <img src="https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/iris_classification.jpg" width="600">
 </div>
 
-2. image classification
-What is image classification? 
+
+2. image classification 
 
 <div align="center">
     <img src="https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/img_classification.jpg" width="600">
