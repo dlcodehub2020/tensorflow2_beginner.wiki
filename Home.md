@@ -13,7 +13,9 @@ What is image classification?
 
 2. text classification
 
-![](https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/text_classification.jpg | width=100)
+<div align="center">
+    <img src="https://github.com/dlcodehub2020/tensorflow2_beginner/blob/main/image/text_classification.jpg" width="300">
+</div>
 
 3. structured data classification
 
